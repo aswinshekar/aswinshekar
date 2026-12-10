@@ -20,10 +20,10 @@ An AI-powered web app that detects your skin type from an uploaded photo and rec
 ### 🧑‍💼 [Smart Employee Allocation System](https://github.com/aswinshekar/SMART-EMPLOYEE-ALLOCATION-SYSTEM-)
 An employee availability monitoring system that tracks engagement and availability using computer vision, and updates a supervisor dashboard and an employee mobile app.
 
-- `backend/`: FastAPI server handling logic and mock data
-- `mobile_app/`: Flutter Android app for employees
-- `dashboard/`: web interface for supervisors
-- `cv_engine/`: computer vision module (planned)
+- **Backend:** FastAPI server handling logic and mock data
+- **Mobile App:** Flutter Android app for employees
+- **Dashboard:** web interface for supervisors
+- **CV Engine:** computer vision module (planned)
 
 ## 🌐 Socials
 
